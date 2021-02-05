@@ -1,6 +1,6 @@
 #### How to use tailwind
 
-Tailwind is used on the html elements. The utility classes are added as any other class names would be used (and can be used w/ react in `classname="`). There are pre-defined values and customized classes and values can be defined in this template in the `tailwind.config.js` file.
+Tailwind is used on html elements. The utility classes are added as any other class names would be used (and can be used w/ react in `classname="`). There are pre-defined values and customized classes and values can be defined in this template in the `tailwind.config.js` file.
 
 A full guide to optimizing the `tailwind.config.js` file for the project can be found [here](https://tailwindcss.com/docs/configuration)
 
