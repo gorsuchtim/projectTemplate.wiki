@@ -5,3 +5,5 @@ This project uses [Gitflow](https://www.atlassian.com/git/tutorials/comparing-wo
 New features or enhancements are added via `feature/` branches, bug fixes are implemented with a `bugfix/`, and any hot fix to be pushed directly to production should be preceded with `hotfix/`.
 
 * [Creating a branch](https://github.com/gorsuchtim/projectTemplate/wiki/Git-workflow:-creating-a-branch)
+* [Branch commit best practices](https://github.com/gorsuchtim/projectTemplate/wiki/Git-workflow:-commit-best-practices)
+* 
