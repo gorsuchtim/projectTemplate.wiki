@@ -8,3 +8,11 @@ The format script can be run at the developer's discretion to validate code in d
 ```
 $ npm run format
 ```
+
+#### Build script
+
+The build script prepares the development/branch code for production by ensuring it has passed linting & formatting requirements and outputting the code into production files. If any code does not pass the requirements outlined by the template (or updated by the team) the build will fail.
+
+```
+$ npm run build
+```
