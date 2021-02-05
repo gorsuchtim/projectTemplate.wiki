@@ -6,3 +6,6 @@ Tailwind is responsive and mobile-first. Styles are set with mobile in mind and 
 
 Additionally, tailwind automatically removes all unused CSS when building for production, which means the final CSS bundle is the smallest it could possibly be. Most Tailwind projects ship less than 10KB of CSS to the client.
 
+* [How to use tailwind](https://github.com/gorsuchtim/projectTemplate/wiki/How-to-use-tailwind)
+* 
+
