@@ -8,7 +8,8 @@
 $ git clone (url for new project repo)
 ```
 
-3.  Copy all files from the local `projectTemplate` repository and paste within the new project folder
-    **_Exclude the `node_modules` and `package-lock.json` files if applicable_**
+3.  Copy all files (_excluding `node_modules`, `readme.md`, and `package-lock.json` files if applicable_) from the local `projectTemplate` repository and paste within the new project folder
 
-4.  Follow steps 2-5 in the [project template installation](https://github.com/gorsuchtim/projectTemplate/wiki/Installing-the-project-template) section of this README to install and spin up the new project local environment
+4.  **_Exclude the `node_modules` and `package-lock.json` files if applicable_**
+
+5.  Follow steps 2-5 in the `Installing the project` section of this README to install and spin up the new project local environment
