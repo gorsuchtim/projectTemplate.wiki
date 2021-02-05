@@ -1,4 +1,4 @@
-### Installing the project
+#### Installing the project
 
 1. Clone the projectTemplate repo to your local environment
 
