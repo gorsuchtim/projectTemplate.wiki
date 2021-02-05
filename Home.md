@@ -4,4 +4,4 @@ This wiki is an introduction to what the project template is, how to use it, and
 
 * [Installing the project template locally](https://github.com/gorsuchtim/projectTemplate/wiki/Installing-the-project-template)
 * [Create a new project](https://github.com/gorsuchtim/projectTemplate/wiki/Create-a-new-project-using-this-template)
-* [Project template git workflow](https://github.com/gorsuchtim/projectTemplate/wiki/Project-template-git-workflow)
+* [Git workflow](https://github.com/gorsuchtim/projectTemplate/wiki/Git-workflow)
